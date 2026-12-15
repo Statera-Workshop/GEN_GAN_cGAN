@@ -1,0 +1,16 @@
+{
+ "name": "gen_cgan",
+ "group": "GEN",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged",
+ "metric": "FD",
+ "value": 3.489,
+ "chance": 584.4215,
+ "first10_loss": 1.87136,
+ "last10_loss": 4.51306,
+ "gpu_h": 0.16,
+ "gpu": "1",
+ "date": "2026-12-14 08:33",
+ "notes": "steps 10000/10000, FD curve [8.1, 2.1, 1.6, 3.5], class match of generated samples 0.775 (chance 0.028)"
+}
